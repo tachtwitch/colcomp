@@ -1,0 +1,50 @@
+POST http://localhost:8080/api/test
+Content-Type: application/json
+Accept: */*
+Accept:application/json
+
+{
+    "program_name":"computer science",
+    "total_credits_required":150,
+    "requirements":[]
+}
+
+
+###
+POST http://localhost:8080/api/create-student
+Content-Type: application/json
+Accept: */*
+Accept:application/json
+
+{
+    "first_name":"daniel",
+    "last_name":"elliot",
+    "middle_name":"falke",
+    "matric_number":"2021/12231",
+    "program_id":"BTechComputerScience",
+    "department_id":"Computer Science Department"
+}
+
+###
+GET http://localhost:3000/api/v1/user/2730cbd1-b2fa-4824-a80-63a958864e6f
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI3MzBjYmQxLWIyZmEtNDgyNC1hOTgwLTYzYTk1ODg2NGU2ZiIsImVtYWlsIjoiZGFtaUBnbWFpbC5jb20iLCJyb2xlIjoiUHJvdmlkZXIiLCJpYXQiOjE3NDYyMDIwMzUsImV4cCI6MTc0NjIwMjkzNX0.glgGPeAacnwKL7zMHImgu7IE2SykUv8rqfBYGNYjBaU
+
+###
+GET http://localhost:8080/api/students
+
+###
+GET http://localhost:3000/api/v1/user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjI3MzBjYmQxLWIyZmEtNDgyNC1hOTgwLTYzYTk1ODg2NGU2ZiIsImVtYWlsIjoiZGFtaUBnbWFpbC5jb20iLCJyb2xlIjoiUHJvdmlkZXIiLCJpYXQiOjE3NDYyMDA5MDMsImV4cCI6MTc0NjIwMTgwM30.wYLYaR4zRXJ0pYsrnPPzmefw4GMldNrxHLMXqIpUL78
+Content-Type: application/json
+
+###
+POST http://localhost:3000/api/v1/auth/login
+Content-Type: application/x-www-form-urlencoded
+Accept: */*
+accept: application/json
+
+{
+    "email":"dami@gmail.com",
+    "password":"CK1%eniol@",
+}

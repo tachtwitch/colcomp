@@ -1,0 +1,2927 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/"
+     xml:base="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:COLCOM="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#"
+     xmlns:COLCOM1="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM">
+        <rdfs:comment>Ontology-Based Enrollment and Academic Planning System for College of Computing, Bells University of Technology</rdfs:comment>
+        <rdfs:label>COLCOM Academic Ontology</rdfs:label>
+        <owl:versionInfo>2.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/academicYear -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/academicYear"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToDepartment -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToDepartment"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToFaculty -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToFaculty"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToProgram -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/belongsToProgram"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/courseAtLevel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/courseAtLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/expectedGraduationDate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/expectedGraduationDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasAdvisor -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasAdvisor"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCompleted -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCompleted"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasContactHours -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasContactHours"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCoreCourse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCoreCourse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseCode -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseCode"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseDescription -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseDescription"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseTitle -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCourseTitle"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCreditUnits -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCreditUnits"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCumulativeGPA -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCumulativeGPA"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCurrentGPA -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasCurrentGPA"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasDateOfBirth -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasDateOfBirth"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasDepartmentName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasDepartmentName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasEmail -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasEmail"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasEnrolledIn -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasEnrolledIn"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasFacultyName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasFacultyName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGender -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGender"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGeneralStudiesCourse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGeneralStudiesCourse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGradePoint -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGradePoint"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGradeValue -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasGradeValue"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLecturerName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLecturerName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLecturerRank -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLecturerRank"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLevel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLevel"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLevelName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasLevelName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMatricNumber -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMatricNumber"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMaxScore -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMaxScore"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMinScore -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasMinScore"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasPhoneNumber -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasPhoneNumber"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasPrerequisite -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasPrerequisite"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramCode -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramCode"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramDuration -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramDuration"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProgramName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProjectCourse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasProjectCourse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasRequirement -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasRequirement"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasSiwesCourse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasSiwesCourse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasStaffID -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasStaffID"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasStudentName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasStudentName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasTotalCreditsEarned -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/hasTotalCreditsEarned"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/levelNumber -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/levelNumber"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/matriculationDate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/matriculationDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/minimumCreditsToGraduate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/minimumCreditsToGraduate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/minimumGPAtoGraduate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/minimumGPAtoGraduate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/offeredInTerm -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/offeredInTerm"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/offersProgram -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/offersProgram"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/registeredForTerm -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/registeredForTerm"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/statusName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/statusName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/teachesCourse -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/teachesCourse"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termEndDate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termEndDate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termName -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termName"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termStartDate -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/termStartDate"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToDepartment -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToDepartment">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <rdfs:comment>Student belongs to this department</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToFaculty -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToFaculty">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College"/>
+        <rdfs:comment>Department belongs to this faculty</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToProgram">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:comment>Student belongs to this degree program</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#courseAtLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#courseAtLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <rdfs:comment>Course is designated for this academic level</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasAdvisor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasAdvisor">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:comment>Student has this academic advisor</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCompleted -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCompleted">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Student has successfully passed this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCoreCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCoreCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Program requires this core/compulsory course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCorequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCorequisite">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Course must be taken concurrently with this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasElectiveCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasElectiveCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Program allows this as elective course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEnrolledIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEnrolledIn">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isEnrolledBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Student is currently enrolled in this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEnrollmentRecord -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEnrollmentRecord">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:comment>Student has this enrollment record</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasFailed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasFailed">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Student has failed this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGeneralStudiesCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGeneralStudiesCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Program requires this general studies course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGrade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGrade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:comment>Enrollment record has this grade</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <rdfs:comment>Student is at this academic level (100-500)</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPrerequisite">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isPrerequisiteOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Course requires this prerequisite course (transitive)</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPrerequisiteGrade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPrerequisiteGrade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:comment>Minimum grade required in prerequisite course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProjectCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProjectCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Program requires this final year project course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasRecommendedPreparation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasRecommendedPreparation">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Course recommends this preparation but not required</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasRequirement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasRequirement">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+        <rdfs:comment>Program has this graduation requirement</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasSiwesCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasSiwesCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Program requires this SIWES course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStatus -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStatus">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <rdfs:comment>Enrollment record has this status</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isEnrolledBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isEnrolledBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Course has this student enrolled</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isPrerequisiteOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#isPrerequisiteOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Course is prerequisite for this other course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#offeredInTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#offeredInTerm">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:comment>Course is offered in this academic term</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#offersProgram -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#offersProgram">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:comment>Department offers this degree program</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Enrollment record is for this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForStudent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForStudent">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Enrollment record belongs to this student</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#recordForTerm">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:comment>Enrollment record is for this term</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#registeredForTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#registeredForTerm">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termHasStudent"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:comment>Student is registered for this academic term</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#satisfiesRequirement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#satisfiesRequirement">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+        <rdfs:comment>Course satisfies this graduation requirement</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#supervisesStudent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#supervisesStudent">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Lecturer supervises this student (project/advising)</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#teachesCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#teachesCourse">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Lecturer teaches this course</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termHasStudent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termHasStudent">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Term has this student registered</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#academicYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#academicYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Academic year (e.g., 2024/2025)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#actualGraduationDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#actualGraduationDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Actual date of graduation</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#expectedGraduationDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#expectedGraduationDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Expected date of graduation</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCollegeName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCollegeName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the college</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasContactHours -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasContactHours">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Total contact hours per week</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Course code (e.g., CSC101, AMS101)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Course description</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseTitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Full title of the course</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCreditUnits -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCreditUnits">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Number of credit units for the course</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCumulativeGPA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCumulativeGPA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Student cumulative Grade Point Average</rdfs:comment>
+        <rdfs:comment xml:lang="en">The combined average of a student&apos;s grades for all academic coursework completed throoght admission. In Nigeria, grades are usually assigned in letters and are based on a 5.0 GPA scale. 
+
+Grade GPA
+
+A 5.0-4.0 (excellent)
+
+B 3.0 (good)
+
+C 2.0 (satisfactory)
+
+D 1.0 (needs improvement)
+
+F 0.0 (fail)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCurrentGPA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCurrentGPA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>The combined average of a student&apos;s grades for all academic coursework completed.In the United States, grades are usually assigned in letters and are based on a 5.0 GPA scale. 
+Grade GPA
+
+A 5.0-4.0 (excellent)
+
+B 3.0 (good)
+
+C 2.0 (satisfactory)
+
+D 1.0 (needs improvement)
+
+F 0.0 (fail)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasDateOfBirth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasDateOfBirth">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Student date of birth</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasDepartmentName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasDepartmentName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the department</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEmail -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasEmail">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Student email address</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGender -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGender">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Student gender</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGradePoint -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGradePoint">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Grade point value (5.0, 4.0, 3.0, 2.0, 1.0, 0.0)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGradeValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasGradeValue">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Grade letter (A, B, C, D, E, F)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Lecturer full name</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerRank -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerRank">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Lecturer academic rank (ASO, Lecturer II, Senior Lecturer, etc.)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLevelName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLevelName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Level name (100L, 200L, 300L, 400L, 500L)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMatricNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMatricNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Student matriculation number</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMaxScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMaxScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Maximum score for grade (100, 69, 59, 49, 44, 39)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMinScore -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMinScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Minimum score for grade (70, 60, 50, 45, 40, 0)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPhoneNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasPhoneNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Student phone number</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramCode -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Program code (e.g., BSC-CS, BTECH-CS)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramDuration">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Program duration in years</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasProgramName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the degree program</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStaffID -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStaffID">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Lecturer staff ID</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStudentName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStudentName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Student full name</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasTotalCreditsEarned -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasTotalCreditsEarned">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Total credits earned by student</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#levelNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#levelNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Level number (100, 200, 300, 400, 500)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#matriculationDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#matriculationDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Date of matriculation</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#minimumCreditsToGraduate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#minimumCreditsToGraduate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <rdfs:comment>Minimum total credits required to graduate</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#minimumGPAtoGraduate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#minimumGPAtoGraduate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:comment>Minimum GPA required to graduate</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#statusName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#statusName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Status name (Registered, Completed, Dropped, Failed, In Progress)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termEndDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termEndDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Term end date</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Term name (First Semester, Second Semester, Summer)</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termStartDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#termStartDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>Term start date</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#AcademicAdviser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#AcademicAdviser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <rdfs:comment xml:lang="en">A member of a college faculty who helps and advises students solely on academic matters.</rdfs:comment>
+        <rdfs:label xml:lang="en">Academic Adviser</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#AcademicStanding -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#AcademicStanding">
+        <rdfs:comment xml:lang="en">Academic Standing classifications and stipulations are defined in the General Announcements for both undergraduate students and graduate students. An undergraduate student&apos;s academic standing is calculated for the Fall and Spring semesters and may be impacted by the term GPA or the cumulative GPA, or both.</rdfs:comment>
+        <rdfs:label xml:lang="en">AcademicStanding</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Faculty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Faculty">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Staff"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#NonTeaching"/>
+        <rdfs:comment xml:lang="en">People who teach courses at U.S. colleges and universities. Faculty members may include professors, associate professors, assistant professors, and instructors.</rdfs:comment>
+        <rdfs:label>Faculty</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#NonTeaching -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#NonTeaching">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Staff"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Prerequisites -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Prerequisites">
+        <rdfs:comment>Programs or courses that a student is required to complete before being permitted to enroll in a more advanced program or course</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Staff -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Staff"/>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm">
+        <rdfs:comment>The period of instruction composed of the fall, spring, and summer semesters for the traditional semester academic calendar. The academic year begins at the start of the fall semester and ends after the last day of the summer semester.
+
+The period of instruction composed of the summer, fall, winter, and spring quadmesters for the quadmester academic calendar. The academic year begins at the start of the summer quadmester and ends after the last day of the spring quadmester.</rdfs:comment>
+        <rdfs:label>Academic Year</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ActiveStudent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ActiveStudent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduatedStudent"/>
+        <rdfs:label>Active Student</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCollegeName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment xml:lang="en">A postsecondary institution that provides an undergraduate education and, in some cases, master&apos;s and doctorate degrees. College, in a separate sense, is a division of a university; for example, College of Business</rdfs:comment>
+        <rdfs:label xml:lang="en">College</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <rdfs:comment xml:lang="en">Courses that provide the foundation of the degree program and are required of all students seeking that degree.</rdfs:comment>
+        <rdfs:label>Core Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#courseAtLevel"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCreditUnits"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasCourseCode"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment xml:lang="en">Regularly scheduled class sessions of one to five hours (or more) per week during a term. A degree program is made up of a specified number of required and elective courses and varies from institution to institution.</rdfs:comment>
+        <rdfs:label>Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CourseRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CourseRequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CreditRequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GPARequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement"/>
+        <rdfs:comment>Specific courses that must be completed</rdfs:comment>
+        <rdfs:label>Course Requirement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CreditRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CreditRequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GPARequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement"/>
+        <rdfs:comment>Minimum credit units required</rdfs:comment>
+        <rdfs:label>Credit Requirement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#minimumCreditsToGraduate"/>
+                <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>A degree program offered by the college (e.g., B.Tech Computer Science)</rdfs:comment>
+        <rdfs:label>Degree Program</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasDepartmentName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Academic department within the college</rdfs:comment>
+        <rdfs:label>Department</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Optional course chosen by student</rdfs:comment>
+        <rdfs:label>Elective Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentRecord">
+        <rdfs:comment>Record of student enrollment in a course with grade</rdfs:comment>
+        <rdfs:label>Enrollment Record</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus">
+        <rdfs:comment>Status of enrollment (Registered, Completed, Dropped, Failed)</rdfs:comment>
+        <rdfs:label>Enrollment Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#FirstSemester -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#FirstSemester">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Semester"/>
+        <rdfs:comment>First semester (Harmattan) at Bells University</rdfs:comment>
+        <rdfs:label>Harmattan Semester</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GPARequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GPARequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement"/>
+        <rdfs:comment>Minimum GPA required for graduation</rdfs:comment>
+        <rdfs:label>GPA Requirement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>University-wide general studies course (GST)</rdfs:comment>
+        <rdfs:label>General Studies Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade">
+        <rdfs:comment>Academic grade (A, B, C, D, E, F)</rdfs:comment>
+        <rdfs:label>Grade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduatedStudent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduatedStudent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>A student who has completed a course of study, either at secondary school or college level. A graduate program at a university is a study course for students who already hold a bachelor&apos;s degree</rdfs:comment>
+        <rdfs:label>Graduated Student</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement">
+        <rdfs:comment>Requirement that must be satisfied to graduate</rdfs:comment>
+        <rdfs:label>Graduation Requirement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Course with practical laboratory component</rdfs:comment>
+        <rdfs:label>Laboratory Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM#Faculty"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasLecturerRank"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student"/>
+        <rdfs:comment>Teaching staff member</rdfs:comment>
+        <rdfs:label>Lecturer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level">
+        <rdfs:comment>Student academic level (100L-500L)</rdfs:comment>
+        <rdfs:label>Academic Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ProjectCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ProjectCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Final year research project course</rdfs:comment>
+        <rdfs:label>Project Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GraduationRequirement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SecondSemester -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SecondSemester">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Semester"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Semester"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer"/>
+        <rdfs:label>Second Semester</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Semester -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Semester">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer"/>
+        <rdfs:comment>Period of study lasting approximately 15 to 16 weeks or one-half the academic year.</rdfs:comment>
+        <rdfs:label>First Semester</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SiwesCourse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SiwesCourse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Course"/>
+        <rdfs:comment>Student Industrial Work Experience Scheme course</rdfs:comment>
+        <rdfs:label>SIWES Course</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Student">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#belongsToProgram"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasAdvisor"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasMatricNumber"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#hasStudentName"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A registered learner in the College of Computing</rdfs:comment>
+        <rdfs:label>Student</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StudentStatus -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StudentStatus">
+        <rdfs:comment>Current student status (Active, Graduated, Withdrawn, Suspended)</rdfs:comment>
+        <rdfs:label>Student Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AcademicTerm"/>
+        <rdfs:label>Summer Term</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#100_Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#100_Level">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#200_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#300_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level"/>
+        <rdfs:label>100 Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#200_Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#200_Level">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#300_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level"/>
+        <rdfs:label>200 Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#300_Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#300_Level">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level"/>
+        <rdfs:label>300 Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level"/>
+        <rdfs:label>400 Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level"/>
+        <rdfs:label>500 Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>MTH101</hasCourseCode>
+        <hasCourseDescription>Algebra, trigonometry, and calculus fundamentals</hasCourseDescription>
+        <hasCourseTitle>General Mathematics I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS102 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS102">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>MTH102</hasCourseCode>
+        <hasCourseDescription>Advanced calculus and linear algebra</hasCourseDescription>
+        <hasCourseTitle>General Mathematics II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS201 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS201">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>MTH103</hasCourseCode>
+        <hasCourseDescription>Practical mathematics applications</hasCourseDescription>
+        <hasCourseTitle>General Practical Mathematics</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS204 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#AMS204">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>MTH104</hasCourseCode>
+        <hasCourseDescription>Advanced practical mathematics</hasCourseDescription>
+        <hasCourseTitle>General Practical Mathematics II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH103"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechComputerScience -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechComputerScience">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501"/>
+        <hasCoreCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC502"/>
+        <hasGeneralStudiesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST101"/>
+        <hasGeneralStudiesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST102"/>
+        <hasGeneralStudiesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103"/>
+        <hasGeneralStudiesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104"/>
+        <hasProgramCode>BTECH-CS</hasProgramCode>
+        <hasProgramDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</hasProgramDuration>
+        <hasProgramName>B.Tech Computer Science</hasProgramName>
+        <hasProjectCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501"/>
+        <hasRequirement rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCoursesRequirement"/>
+        <hasRequirement rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinCreditsRequirement"/>
+        <hasRequirement rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinGPARequirement"/>
+        <hasRequirement rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement"/>
+        <hasSiwesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC499"/>
+        <minimumCreditsToGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">120</minimumCreditsToGraduate>
+        <minimumGPAtoGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</minimumGPAtoGraduate>
+        <offersProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ComputerScienceDepartment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechCyberSecurity -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechCyberSecurity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <hasProgramCode>BTECH-CYB</hasProgramCode>
+        <hasProgramDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</hasProgramDuration>
+        <hasProgramName>B.Tech Cyber Security</hasProgramName>
+        <minimumCreditsToGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">120</minimumCreditsToGraduate>
+        <minimumGPAtoGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</minimumGPAtoGraduate>
+        <offersProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CyberSecurityDepartment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechDataScience -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechDataScience">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <hasProgramCode>BTECH-DS</hasProgramCode>
+        <hasProgramDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</hasProgramDuration>
+        <hasProgramName>B.Tech Data Science</hasProgramName>
+        <minimumCreditsToGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">120</minimumCreditsToGraduate>
+        <minimumGPAtoGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</minimumGPAtoGraduate>
+        <offersProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DataScienceDepartment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechSoftwareEngineering -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechSoftwareEngineering">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DegreeProgram"/>
+        <hasProgramCode>BTECH-SE</hasProgramCode>
+        <hasProgramDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</hasProgramDuration>
+        <hasProgramName>B.Tech Software Engineering</hasProgramName>
+        <minimumCreditsToGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">120</minimumCreditsToGraduate>
+        <minimumGPAtoGraduate rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</minimumGPAtoGraduate>
+        <offersProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SoftwareEngineeringDepartment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC101</hasCourseCode>
+        <hasCourseDescription>Fundamentals of Computing</hasCourseDescription>
+        <hasCourseTitle>Introduction to Computer Science</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC102</hasCourseCode>
+        <hasCourseDescription>Fundamentals of problem solving using computing techniques</hasCourseDescription>
+        <hasCourseTitle>Introduction to Problem Solving</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC201</hasCourseCode>
+        <hasCourseDescription>Fundamentals of computer programing with C</hasCourseDescription>
+        <hasCourseTitle>Computer Programming</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC202</hasCourseCode>
+        <hasCourseDescription>OOP concepts using C++</hasCourseDescription>
+        <hasCourseTitle>Object-Oriented Programming</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC203</hasCourseCode>
+        <hasCourseDescription>Structured Programming</hasCourseDescription>
+        <hasCourseTitle>Structured Programming</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC204 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC204">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC204</hasCourseCode>
+        <hasCourseDescription>Introduction to Compiler Design and construction</hasCourseDescription>
+        <hasCourseTitle>Compiler Design and Construction</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC205 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC205">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC205</hasCourseCode>
+        <hasCourseDescription>Fundamentals of operating systems</hasCourseDescription>
+        <hasCourseTitle>Introduction to Operating Systems</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC206 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC206">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC206</hasCourseCode>
+        <hasCourseDescription>Operating system concepts and design</hasCourseDescription>
+        <hasCourseTitle>Operating Systems</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC207</hasCourseCode>
+        <hasCourseDescription>Practical programming exercises</hasCourseDescription>
+        <hasCourseTitle>Programming Laboratory I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC208 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC208">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC208</hasCourseCode>
+        <hasCourseDescription>Advanced programming projects</hasCourseDescription>
+        <hasCourseTitle>Programming Laboratory II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC301</hasCourseCode>
+        <hasCourseDescription>Software development methodologies</hasCourseDescription>
+        <hasCourseTitle>Software Engineering I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC302</hasCourseCode>
+        <hasCourseDescription>Advanced software engineering practices</hasCourseDescription>
+        <hasCourseTitle>Software Engineering II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC303</hasCourseCode>
+        <hasCourseDescription>Network architecture and protocols</hasCourseDescription>
+        <hasCourseTitle>Computer Networks</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC304 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC304">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC304</hasCourseCode>
+        <hasCourseDescription>Compiler design and implementation</hasCourseDescription>
+        <hasCourseTitle>Compiler Construction</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC305</hasCourseCode>
+        <hasCourseDescription>AI fundamentals and techniques</hasCourseDescription>
+        <hasCourseTitle>Artificial Intelligence</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC306 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC306">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC306</hasCourseCode>
+        <hasCourseDescription>Graphics programming and visualization</hasCourseDescription>
+        <hasCourseTitle>Computer Graphics</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC307 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC307">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC307</hasCourseCode>
+        <hasCourseDescription>Web development technologies</hasCourseDescription>
+        <hasCourseTitle>Web Programming</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC308 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC308">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC308</hasCourseCode>
+        <hasCourseDescription>Mobile app development for Android/iOS</hasCourseDescription>
+        <hasCourseTitle>Mobile Application Development</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>CSC401</hasCourseCode>
+        <hasCourseDescription>Research methodology for computer science</hasCourseDescription>
+        <hasCourseTitle>Research Methods</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC402</hasCourseCode>
+        <hasCourseDescription>Final year project phase 1</hasCourseDescription>
+        <hasCourseTitle>Project I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC403 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC403">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC403</hasCourseCode>
+        <hasCourseDescription>Cybersecurity fundamentals</hasCourseDescription>
+        <hasCourseTitle>Information Security</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC404 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC404">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC404</hasCourseCode>
+        <hasCourseDescription>Cloud platforms and services</hasCourseDescription>
+        <hasCourseTitle>Cloud Computing</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC405 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC405">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC405</hasCourseCode>
+        <hasCourseDescription>Machine learning algorithms and applications</hasCourseDescription>
+        <hasCourseTitle>Machine Learning</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC406 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC406">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC406</hasCourseCode>
+        <hasCourseDescription>Data mining techniques and applications</hasCourseDescription>
+        <hasCourseTitle>Data Mining</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC499 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC499">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SiwesCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">24</hasContactHours>
+        <hasCourseCode>CSC499</hasCourseCode>
+        <hasCourseDescription>Industrial training placement</hasCourseDescription>
+        <hasCourseTitle>Student Industrial Work Experience Scheme (SIWES)</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ProjectCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC501</hasCourseCode>
+        <hasCourseDescription>Final year project phase 2</hasCourseDescription>
+        <hasCourseTitle>Project II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC502 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC502">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>CSC502</hasCourseCode>
+        <hasCourseDescription>Technical seminar presentations</hasCourseDescription>
+        <hasCourseTitle>Seminar</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC503 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC503">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC503</hasCourseCode>
+        <hasCourseDescription>Advanced algorithm design and analysis</hasCourseDescription>
+        <hasCourseTitle>Advanced Algorithms</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC504 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC504">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC504</hasCourseCode>
+        <hasCourseDescription>Blockchain and cryptocurrency fundamentals</hasCourseDescription>
+        <hasCourseTitle>Blockchain Technology</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC403"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC505 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC505">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC505</hasCourseCode>
+        <hasCourseDescription>NLP techniques and applications</hasCourseDescription>
+        <hasCourseTitle>Natural Language Processing</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC506 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC506">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ElectiveCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>CSC506</hasCourseCode>
+        <hasCourseDescription>IoT systems and applications</hasCourseDescription>
+        <hasCourseTitle>Internet of Things</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College"/>
+        <hasFacultyName>College of Computing</hasFacultyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfNaturalAndAppliedSciences -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfNaturalAndAppliedSciences">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#College"/>
+        <hasFacultyName>College of Natural and Applied Sciences</hasFacultyName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ComputerScienceDepartment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ComputerScienceDepartment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <belongsToFaculty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing"/>
+        <hasDepartmentName>Computer Science</hasDepartmentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCoursesRequirement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCoursesRequirement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CourseRequirement"/>
+        <rdfs:comment>All core courses must be completed</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CyberSecurityDepartment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CyberSecurityDepartment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <belongsToFaculty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing"/>
+        <hasDepartmentName>Cyber Security</hasDepartmentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DataScienceDepartment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DataScienceDepartment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <belongsToFaculty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing"/>
+        <hasDepartmentName>Data Science</hasDepartmentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrAdeyemi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrAdeyemi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <hasLecturerName>Dr. Adeyemi Johnson</hasLecturerName>
+        <hasLecturerRank>Senior Lecturer</hasLecturerRank>
+        <hasStaffID>STF001</hasStaffID>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkafor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkafor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <hasLecturerName>Dr. Okafor Mary</hasLecturerName>
+        <hasLecturerRank>Lecturer I</hasLecturerRank>
+        <hasStaffID>STF002</hasStaffID>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkonkwo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkonkwo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <hasLecturerName>Dr. Okonkwo Chioma</hasLecturerName>
+        <hasLecturerRank>Senior Lecturer</hasLecturerRank>
+        <hasStaffID>STF004</hasStaffID>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC405"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC505"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Fatima_Aliyu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Fatima_Aliyu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ActiveStudent"/>
+        <COLCOM1:hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC502"/>
+        <belongsToDepartment rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CyberSecurityDepartment"/>
+        <belongsToProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechCyberSecurity"/>
+        <expectedGraduationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2028-07-30</expectedGraduationDate>
+        <hasAdvisor rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkonkwo"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC204"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC205"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC206"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY102"/>
+        <hasCumulativeGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.05</hasCumulativeGPA>
+        <hasCurrentGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.10</hasCurrentGPA>
+        <hasDateOfBirth rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2004-07-10</hasDateOfBirth>
+        <hasEmail>fatima.aliyu@bellsuniversity.edu.ng</hasEmail>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <hasGender>Female</hasGender>
+        <hasLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance"/>
+        <hasMatricNumber>2023/10601</hasMatricNumber>
+        <hasPhoneNumber>08034567890</hasPhoneNumber>
+        <hasStudentName>Fatima Aliyu Mohammed</hasStudentName>
+        <hasTotalCreditsEarned rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">65</hasTotalCreditsEarned>
+        <matriculationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-10-01</matriculationDate>
+        <registeredForTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GES101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GES101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>GST101</hasCourseCode>
+        <hasCourseDescription>Communication skills in English</hasCourseDescription>
+        <hasCourseTitle>Use of English I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GES102 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GES102">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>GST102</hasCourseCode>
+        <hasCourseDescription>Advanced communication skills</hasCourseDescription>
+        <hasCourseTitle>Use of English II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>GST103</hasCourseCode>
+        <hasCourseDescription>Study of Nigerian culture and society</hasCourseDescription>
+        <hasCourseTitle>Nigerian Peoples and Culture</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GeneralStudiesCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>GST104</hasCourseCode>
+        <hasCourseDescription>Introduction to logical reasoning</hasCourseDescription>
+        <hasCourseTitle>Logic and Philosophy</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</hasGradePoint>
+        <hasGradeValue>A</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">70</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeB -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.0</hasGradePoint>
+        <hasGradeValue>B</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">69</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">60</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeC -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</hasGradePoint>
+        <hasGradeValue>C</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">59</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">50</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</hasGradePoint>
+        <hasGradeValue>D</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">49</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">45</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</hasGradePoint>
+        <hasGradeValue>E</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">44</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">40</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeF -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GradeF">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Grade"/>
+        <hasGradePoint rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</hasGradePoint>
+        <hasGradeValue>F</hasGradeValue>
+        <hasMaxScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">39</hasMaxScore>
+        <hasMinScore rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</hasMinScore>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#FirstSemester"/>
+        <academicYear>2024/2025</academicYear>
+        <termEndDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-01-31</termEndDate>
+        <termName>Harmattan Semester</termName>
+        <termStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-09-01</termStartDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#100_Level"/>
+        <hasLevelName>100L</hasLevelName>
+        <levelNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">100</levelNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level200Instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#200_Level"/>
+        <hasLevelName>200L</hasLevelName>
+        <levelNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">200</levelNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level300Instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#300_Level"/>
+        <hasLevelName>300L</hasLevelName>
+        <levelNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">300</levelNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#400_Level"/>
+        <hasLevelName>400L</hasLevelName>
+        <levelNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">400</levelNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#500_Level"/>
+        <hasLevelName>500L</hasLevelName>
+        <levelNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">500</levelNumber>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinCreditsRequirement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinCreditsRequirement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CreditRequirement"/>
+        <rdfs:comment>Minimum 120 credit units required for B.Tech graduation</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinGPARequirement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MinGPARequirement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GPARequirement"/>
+        <rdfs:comment>Minimum 1.0 GPA required for graduation</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MrBello -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MrBello">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Lecturer"/>
+        <hasLecturerName>Mr. Bello Ibrahim</hasLecturerName>
+        <hasLecturerRank>Lecturer II</hasLecturerRank>
+        <hasStaffID>STF003</hasStaffID>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207"/>
+        <teachesCourse rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC307"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Omowaye_Damilare -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Omowaye_Damilare">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ActiveStudent"/>
+        <belongsToDepartment rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ComputerScienceDepartment"/>
+        <belongsToProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechComputerScience"/>
+        <expectedGraduationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-07-30</expectedGraduationDate>
+        <hasAdvisor rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrAdeyemi"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC204"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC205"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC206"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC208"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC304"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC306"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC403"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC405"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC499"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH103"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH104"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY103"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY104"/>
+        <hasCumulativeGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.15</hasCumulativeGPA>
+        <hasCurrentGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.25</hasCurrentGPA>
+        <hasDateOfBirth rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2002-05-15</hasDateOfBirth>
+        <hasEmail>omowaye.damilare@bellsuniversity.edu.ng</hasEmail>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC501"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC502"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC503"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC505"/>
+        <hasGender>Male</hasGender>
+        <hasLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level500Instance"/>
+        <hasMatricNumber>2021/10470</hasMatricNumber>
+        <hasPhoneNumber>08012345678</hasPhoneNumber>
+        <hasStudentName>Omowaye Oluwadamilare Kolade</hasStudentName>
+        <hasTotalCreditsEarned rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">105</hasTotalCreditsEarned>
+        <matriculationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-10-01</matriculationDate>
+        <registeredForTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>PHY101</hasCourseCode>
+        <hasCourseDescription>Mechanics and properties of matter</hasCourseDescription>
+        <hasCourseTitle>General Physics I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY102 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY102">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CoreCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasContactHours>
+        <hasCourseCode>PHY102</hasCourseCode>
+        <hasCourseDescription>Electricity, magnetism, and waves</hasCourseDescription>
+        <hasCourseTitle>General Physics II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY103 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY103">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>PHY103</hasCourseCode>
+        <hasCourseDescription>Practical physics experiments</hasCourseDescription>
+        <hasCourseTitle>General Practical Physics I</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</hasCreditUnits>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY104 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY104">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#LaboratoryCourse"/>
+        <courseAtLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level100Instance"/>
+        <hasContactHours rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</hasContactHours>
+        <hasCourseCode>PHY104</hasCourseCode>
+        <hasCourseDescription>Advanced physics experiments</hasCourseDescription>
+        <hasCourseTitle>General Practical Physics II</hasCourseTitle>
+        <hasCreditUnits rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</hasCreditUnits>
+        <hasPrerequisite rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY103"/>
+        <offeredInTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Paul_Okon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Paul_Okon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ActiveStudent"/>
+        <belongsToDepartment rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ComputerScienceDepartment"/>
+        <belongsToProgram rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#BTechComputerScience"/>
+        <expectedGraduationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-07-30</expectedGraduationDate>
+        <hasAdvisor rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#DrOkafor"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC201"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC202"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC203"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC204"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC205"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC206"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC207"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC208"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC301"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC302"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC303"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC305"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST103"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#GST104"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#MTH102"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY101"/>
+        <hasCompleted rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#PHY102"/>
+        <hasCumulativeGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.75</hasCumulativeGPA>
+        <hasCurrentGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.85</hasCurrentGPA>
+        <hasDateOfBirth rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2003-03-20</hasDateOfBirth>
+        <hasEmail>paul.okon@bellsuniversity.edu.ng</hasEmail>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC401"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC402"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC403"/>
+        <hasEnrolledIn rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CSC405"/>
+        <hasGender>Male</hasGender>
+        <hasLevel rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Level400Instance"/>
+        <hasMatricNumber>2022/10523</hasMatricNumber>
+        <hasPhoneNumber>08023456789</hasPhoneNumber>
+        <hasStudentName>Paul Okon Williams</hasStudentName>
+        <hasTotalCreditsEarned rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">85</hasTotalCreditsEarned>
+        <matriculationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-10-01</matriculationDate>
+        <registeredForTerm rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Harmattan2024"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Rainy2025">
+        <academicYear>2024/2025</academicYear>
+        <termEndDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-07-31</termEndDate>
+        <termName>Rainy Semester</termName>
+        <termStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-02-15</termStartDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SoftwareEngineeringDepartment -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#SoftwareEngineeringDepartment">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Department"/>
+        <belongsToFaculty rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#CollegeOfComputing"/>
+        <hasDepartmentName>Software Engineering</hasDepartmentName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusCompleted -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusCompleted">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <statusName>Completed</statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusDropped -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusDropped">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <statusName>Dropped</statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusFailed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusFailed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <statusName>Failed</statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusInProgress -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusInProgress">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <statusName>In Progress</statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusRegistered -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#StatusRegistered">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#EnrollmentStatus"/>
+        <statusName>Registered</statusName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer2025 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer2025">
+        <rdf:type rdf:resource="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#Summer"/>
+        <academicYear>2024/2025</academicYear>
+        <termEndDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-09-30</termEndDate>
+        <termName>Summer Term</termName>
+        <termStartDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-08-01</termStartDate>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/tachtwitch/ontologies/2026/1/COLCOM/#ResidencyRequirement">
+        <rdfs:comment>Minimum 90 credits must be earned at Bells University</rdfs:comment>
+        <rdfs:comment>Minimum credits that must be earned at the institution</rdfs:comment>
+        <rdfs:label>Residency Requirement</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
